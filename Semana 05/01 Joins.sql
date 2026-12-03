@@ -182,6 +182,8 @@ LEFT JOIN LATERAL (
 
 
 
+SELECT r.nombre  FROM 
+(SELECT socio_id, nombre FROM socios) AS r;
 
 
 
