@@ -1,3 +1,4 @@
+
 CREATE TABLE categorias (
     id_categoria INTEGER PRIMARY KEY,
     nombre       VARCHAR(60) NOT NULL UNIQUE
@@ -38,6 +39,7 @@ CREATE TABLE matriculas (
     nota_final      INTEGER CHECK (nota_final BETWEEN 0 AND 20),
     UNIQUE (id_estudiante, id_curso)
 );
+
 
 
 
@@ -1887,4 +1889,9 @@ INSERT INTO matriculas (id_matricula, id_estudiante, id_curso, fecha_matricula, 
     (91469, 5103, 118, DATE '2026-11-30', 129.90, 78, NULL),
     (91470, 5169, 106, DATE '2026-11-30', 265.41, 100, 15),
     (91471, 5298, 129, DATE '2026-11-30', 188.93, 100, 15);
+
+
+
+
+
 
