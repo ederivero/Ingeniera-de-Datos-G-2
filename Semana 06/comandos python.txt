@@ -1,0 +1,9 @@
+un entorno virtual sirve para almacenar todas las librerias que vamos a utilizar de manera local sin interferir con el python global
+py -m venv ENTORNO  > creamos un nuevo entorno virtual 
+ENTORNO/Scripts/activate    > asi se levanta el entorno en Windows
+source ENTORNO/bin/activate > asi se levanta el entorno en Mac | Linux | ubuntu
+deactivate                  > asi se desactiva el entorno y se vuelve a usar python global
+pip install LIBRERIA        > para instalar nuevas librerias desde pipy.org
+pip list                    > lista las librerias instaladas
+pip freeze                  > lista las librerias en formato raw
+pip freeze > ARCHIVO        > guarda lo que se muestra en la terminal en el archivo indicado
