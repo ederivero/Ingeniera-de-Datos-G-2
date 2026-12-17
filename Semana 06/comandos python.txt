@@ -7,3 +7,5 @@ pip install LIBRERIA        > para instalar nuevas librerias desde pipy.org
 pip list                    > lista las librerias instaladas
 pip freeze                  > lista las librerias en formato raw
 pip freeze > ARCHIVO        > guarda lo que se muestra en la terminal en el archivo indicado
+pip install -r requirements.txt > instala las librerias definidas en el archivo requirements.txt
+pip uninstall LIBRERIA      > desinstalamos la libreria del entorno / global

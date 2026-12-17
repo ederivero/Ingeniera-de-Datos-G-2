@@ -30,4 +30,4 @@ with conexion.cursor() as cursor:
     primeros = cursor.fetchmany(3)
     print("3 primeros pedidos", primeros)
 
-    
+conexion.close()
