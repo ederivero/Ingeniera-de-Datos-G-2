@@ -1,0 +1,26 @@
+Farmacias Misti es una cadena ficticia de farmacias en Arequipa. Tiene 4 sucursales sus ventas de una semana estan en el archivo ventas.csv. Revisar bien este archivo porque tiene errores (a proposito)
+Objetivo: ejecutar el script de python que permita obtener los datos y almacenarlos en dos tablas nuevas ventas_limpias y ventas_por_categorias
+
+1. Crear bd llamada farmacias_misti
+2. Restaurar la data desde el archivo 01_crear_bd_farmacias.sql
+3. Crear el archivo .env 
+4. Copiar el etl_farmacias_plantilla.py como etl_farmacias.py
+5. Dejar ventas.csv dentro de la carpeta datos
+
+Datos de origen (datasources)
+1. datos/ventas.csv
+2. productos (tabla)
+3. sucursales
+
+NOTA: El csv no trae precio el precio sale o proviene de la tabla productos
+NOTA2: El csv tiene errores
+
+Pasos ETL
+1. Extraer la info del csv y de las tablas
+2. Transformar eliminando duplicados drop_duplicates()
+    . Quedar con las filas cuya cantidad de ventas > 0
+    Unir ventas con productos merge() mediante su sku (Stock Keeping Unit)
+    Crear la columna monto en la tabla que vendria de la cantidad * precio
+    Agrupar por categoria usando el metodo groupby() y agg()
+
+3. Cargar la info en una nueva tabla ventas_limpias y en la tabla ventas_por_categorias usando el formato replace 
